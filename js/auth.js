@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
         nid: '1234567890',
         password: 'password123',
         name: 'Shahriar Ferdous',
-        photo: 'img/shahriar.jpg'
+        photo: 'img/shahriar.png'
     };
 
     if (loginForm) {
