@@ -6,11 +6,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const loginForm = document.getElementById('loginForm');
     const errorMsg = document.getElementById('errorMsg');
 
-    // Dummy user for testing
+    // Test user for MVP
     const DUMMY_USER = {
         nid: '1234567890',
         password: 'password123',
-        name: 'John Doe'
+        name: 'Shahriar Ferdous',
+        photo: 'img/shahriar.jpg'
     };
 
     if (loginForm) {
