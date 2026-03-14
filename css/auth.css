@@ -1,0 +1,114 @@
+/* 
+  Bangladesh 2.0 - Auth CSS 
+*/
+
+.auth-container {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--bg-color);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.auth-header .logo-icon {
+    width: 64px;
+    height: 64px;
+    background: var(--primary-color);
+    margin: 0 auto 16px;
+    font-size: 32px;
+}
+
+.auth-header h1 {
+    font-size: 28px;
+    color: var(--text-main);
+}
+
+.auth-form {
+    width: 100%;
+    background: var(--surface-color);
+    padding: 30px 20px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 16px;
+    color: var(--text-light);
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 16px 14px 44px;
+    background: var(--bg-color);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    transition: var(--transition-fast);
+}
+
+.input-wrapper input:focus {
+    border-color: var(--primary-color);
+    background: #fff;
+}
+
+.auth-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    color: white;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 106, 78, 0.2);
+    margin-top: 10px;
+}
+
+.auth-footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.auth-footer a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.error-msg {
+    color: var(--secondary-color);
+    font-size: 13px;
+    text-align: center;
+    background: #fff0f0;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    display: none;
+}

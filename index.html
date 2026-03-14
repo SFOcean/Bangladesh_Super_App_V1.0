@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bangladesh 2.0 - A unified dashboard for all government services.">
+    <title>Bangladesh 2.0 | Dashboard</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Dashboard Header -->
+        <header class="app-header">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-flag-bd"></i></div>
+                    <h1>Bangladesh <span>2.0</span></h1>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar-wrapper" id="userMenuBtn" style="cursor: pointer;">
+                        <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                            alt="User Profile" class="avatar" id="userAvatar">
+                    </div>
+                    <button class="menu-btn" aria-label="Logout" id="directLogoutBtn"><i
+                            class="fa-solid fa-right-from-bracket"></i></button>
+                </div>
+            </div>
+            <div class="greeting-area">
+                <h2 id="greetingText">Good Morning, Citizen</h2>
+                <p>What service do you need today?</p>
+            </div>
+            <div class="search-bar">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search for a service or ministry..." id="serviceSearch">
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="dashboard-content">
+            <!-- Ministry of Home Affairs -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-blue"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Ministry of Home Affairs</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="https://www.epassport.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-blue"><i class="fa-solid fa-passport"></i></div>
+                        <h4>e-Passport</h4>
+                        <p>Apply for new passport or renewal</p>
+                    </a>
+                    <a href="https://pcc.police.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-green"><i class="fa-solid fa-shield-check"></i></div>
+                        <h4>Police Clearance</h4>
+                        <p>Apply for PCC online securely</p>
+                    </a>
+                    <a href="https://gd.police.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-red"><i class="fa-solid fa-file-shield"></i></div>
+                        <h4>Online GD</h4>
+                        <p>File General Diary from home</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Ministry of Land -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-green"><i class="fa-solid fa-map"></i></div>
+                    <h3>Ministry of Land</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="https://eporcha.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-yellow"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <h4>e-Porcha</h4>
+                        <p>Download land records & Khatian</p>
+                    </a>
+                    <a href="https://mutation.land.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-purple"><i class="fa-solid fa-file-signature"></i></div>
+                        <h4>e-Mutation</h4>
+                        <p>Apply for land ownership change</p>
+                    </a>
+                    <a href="https://ldtax.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-blue"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                        <h4>Land Tax</h4>
+                        <p>Pay your land development tax</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Ministry of Finance (NBR) -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-yellow"><i class="fa-solid fa-coins"></i></div>
+                    <h3>Finance (NBR)</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="javascript:void(0)" class="service-card" data-category="finance">
+                        <i class="fa-solid fa-id-card"></i>
+                        <h4>e-TIN</h4>
+                        <p>Taxpayer number issuance</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="finance">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <h4>e-Return</h4>
+                        <p>Annual income tax filing</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="finance">
+                        <i class="fa-solid fa-receipt"></i>
+                        <h4>VAT Online</h4>
+                        <p>Registration for businesses</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- BRTA -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-red"><i class="fa-solid fa-car-side"></i></div>
+                    <h3>Transport (BRTA)</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="https://bsp.brta.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-red"><i class="fa-solid fa-id-card"></i></div>
+                        <h4>Driving License</h4>
+                        <p>Learner & Permanent license services</p>
+                    </a>
+                    <a href="https://bsp.brta.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-blue"><i class="fa-solid fa-car-side"></i></div>
+                        <h4>Vehicle Reg</h4>
+                        <p>Digital registration and smart card</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="transport">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <h4>Tax Token</h4>
+                        <p>Digital vehicle taxes</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Local Government -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-indigo"><i class="fa-solid fa-city"></i></div>
+                    <h3>Local Government</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="https://bdris.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-blue"><i class="fa-solid fa-cake-candles"></i></div>
+                        <h4>Birth Registration</h4>
+                        <p>New registration & corrections</p>
+                    </a>
+                    <a href="https://etradelicense.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-purple"><i class="fa-solid fa-briefcase"></i></div>
+                        <h4>Trade License</h4>
+                        <p>Online application for businesses</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Health & Family Welfare -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-teal"><i class="fa-solid fa-staff-snake"></i></div>
+                    <h3>Health & Welfare</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="https://surokkha.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-red"><i class="fa-solid fa-vial-virus"></i></div>
+                        <h4>Surokkha</h4>
+                        <p>Vaccination registration & status</p>
+                    </a>
+                    <a href="https://dghs.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-green"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h4>Health Records</h4>
+                        <p>Official health statistics & ID</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="health">
+                        <i class="fa-solid fa-hospital-user"></i>
+                        <h4>DGHS Dashboard</h4>
+                        <p>Hospital beds & medical records</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Ministry of Education -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-orange"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Education</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="http://www.educationboardresults.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-purple"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h4>Board Results</h4>
+                        <p>SSC, HSC & Equivalent results</p>
+                    </a>
+                    <a href="https://mopme.gov.bd" target="_blank" class="service-card">
+                        <div class="icon-box bg-yellow"><i class="fa-solid fa-money-check-dollar"></i></div>
+                        <h4>EFT Scholarship</h4>
+                        <p>Check status of online payments</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Post, Telecom & IT -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-purple"><i class="fa-solid fa-tower-cell"></i></div>
+                    <h3>Telecom & IT</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="javascript:void(0)" class="service-card" data-category="telecom">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h4>Utility Bills</h4>
+                        <p>Integrated payment via EkPay</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="telecom">
+                        <i class="fa-solid fa-box-open"></i>
+                        <h4>Postal e-Commerce</h4>
+                        <p>Post office tracking</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- NGO Affairs && MRA -->
+            <section class="service-category">
+                <div class="category-header">
+                    <div class="category-icon bg-gray"><i class="fa-solid fa-handshake-angle"></i></div>
+                    <h3>NGO & Microfinance</h3>
+                </div>
+                <div class="services-grid">
+                    <a href="javascript:void(0)" class="service-card" data-category="ngo">
+                        <i class="fa-solid fa-globe"></i>
+                        <h4>NGO Directory</h4>
+                        <p>Search active projects</p>
+                    </a>
+                    <a href="javascript:void(0)" class="service-card" data-category="ngo">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                        <h4>MFI Verification</h4>
+                        <p>Check licensed micro-loans</p>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- User Menu Modal (Glassmorphism Slide-up) -->
+        <div class="user-menu-overlay" id="userMenuOverlay">
+            <div class="user-menu">
+                <div class="menu-handle"></div>
+                <div class="menu-header">
+                    <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                        alt="User" class="menu-avatar">
+                    <div class="menu-user-info">
+                        <h4 id="menuUserName">Citizen User</h4>
+                        <p id="menuUserNid">NID: 1234567890</p>
+                    </div>
+                    <button class="close-menu" id="closeMenuBtn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <div class="menu-sections">
+                    <div class="wallet-card">
+                        <div class="wallet-info">
+                            <span>Citizen Wallet</span>
+                            <h3>৳ 2,450.00</h3>
+                        </div>
+                        <button class="add-funds"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+
+                    <div class="menu-grid">
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-user-gear"></i>
+                            <span>Profile Details</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Security</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-credit-card"></i>
+                            <span>Payment Methods</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Help Center</span>
+                        </a>
+                    </div>
+
+                    <button class="logout-action" id="logoutBtn">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+            <a href="activity.html" class="nav-item">
+                <i class="fa-solid fa-clock"></i>
+                <span>Activity</span>
+            </a>
+            <a href="scanner.html" class="nav-item scanner-btn">
+                <div class="scanner-icon">
+                    <i class="fa-solid fa-qrcode"></i>
+                </div>
+            </a>
+            <a href="inbox.html" class="nav-item">
+                <i class="fa-regular fa-bell"></i>
+                <span>Inbox</span>
+                <span class="badge">3</span>
+            </a>
+            <a href="profile.html" class="nav-item">
+                <i class="fa-regular fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

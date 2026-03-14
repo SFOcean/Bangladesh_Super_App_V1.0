@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inbox | Bangladesh 2.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <style>
+        .inbox-container {
+            padding: 20px;
+        }
+
+        .message-tabs {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .tab {
+            padding: 8px 16px;
+            border-radius: var(--radius-full);
+            font-size: 13px;
+            font-weight: 500;
+            background: white;
+            color: var(--text-muted);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .tab.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .messages-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .message-card {
+            background: white;
+            padding: 16px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid transparent;
+        }
+
+        .message-card.unread {
+            border-left-color: var(--primary-color);
+        }
+
+        .msg-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+
+        .msg-top h4 {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .msg-time {
+            font-size: 11px;
+            color: var(--text-light);
+        }
+
+        .msg-preview {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header" style="padding-bottom: 24px;">
+            <div class="header-top">
+                <a href="index.html" class="menu-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                <h1>Inbox</h1>
+                <div class="user-profile">
+                    <div class="avatar-wrapper" id="userMenuBtn" style="cursor: pointer;">
+                        <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                            alt="User" class="avatar">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="inbox-container">
+            <div class="message-tabs">
+                <button class="tab active">All Messages</button>
+                <button class="tab">Notifications</button>
+                <button class="tab">Alerts</button>
+            </div>
+
+            <div class="messages-list">
+                <div class="message-card unread">
+                    <div class="msg-top">
+                        <h4>Passport Office</h4>
+                        <span class="msg-time">10:45 AM</span>
+                    </div>
+                    <p class="msg-preview">Your e-Passport application has been processed. You can collect your passport
+                        from the Agargaon branch tomorrow between 9 AM and 4 PM.</p>
+                </div>
+
+                <div class="message-card unread">
+                    <div class="msg-top">
+                        <h4>Election Commission</h4>
+                        <span class="msg-time">2h ago</span>
+                    </div>
+                    <p class="msg-preview">Voter list update for 2026: Please verify your information in the digital
+                        portal to ensure your voting center is correct.</p>
+                </div>
+
+                <div class="message-card">
+                    <div class="msg-top">
+                        <h4>BRTA Service</h4>
+                        <span class="msg-time">Yesterday</span>
+                    </div>
+                    <p class="msg-preview">Registration for vehicle Dhaka-Metro-GA-123 has been successfully completed.
+                        Download your digital registration card now.</p>
+                </div>
+
+                <div class="message-card">
+                    <div class="msg-top">
+                        <h4>Land Ministry</h4>
+                        <span class="msg-time">Mar 10</span>
+                    </div>
+                    <p class="msg-preview">Regarding Khatian request #4521: Your request has been approved and the
+                        digital copy is available in your Activity records.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- User Menu Modal (Glassmorphism Slide-up) -->
+        <div class="user-menu-overlay" id="userMenuOverlay">
+            <div class="user-menu">
+                <div class="menu-handle"></div>
+                <div class="menu-header">
+                    <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                        alt="User" class="menu-avatar">
+                    <div class="menu-user-info">
+                        <h4 id="menuUserName">Citizen User</h4>
+                        <p id="menuUserNid">NID: 1234567890</p>
+                    </div>
+                    <button class="close-menu" id="closeMenuBtn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <div class="menu-sections">
+                    <div class="wallet-card">
+                        <div class="wallet-info">
+                            <span>Citizen Wallet</span>
+                            <h3>৳ 2,450.00</h3>
+                        </div>
+                        <button class="add-funds"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+
+                    <div class="menu-grid">
+                        <a href="profile.html" class="menu-item">
+                            <i class="fa-solid fa-user-gear"></i>
+                            <span>Profile Details</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Security</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-credit-card"></i>
+                            <span>Payment Methods</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Help Center</span>
+                        </a>
+                    </div>
+
+                    <button class="logout-action" id="logoutBtn">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i><span>Home</span></a>
+            <a href="activity.html" class="nav-item"><i class="fa-solid fa-clock"></i><span>Activity</span></a>
+            <a href="scanner.html" class="nav-item scanner-btn">
+                <div class="scanner-icon"><i class="fa-solid fa-qrcode"></i></div>
+            </a>
+            <a href="inbox.html" class="nav-item active"><i class="fa-solid fa-bell"></i><span>Inbox</span><span
+                    class="badge">3</span></a>
+            <a href="profile.html" class="nav-item"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+        </nav>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

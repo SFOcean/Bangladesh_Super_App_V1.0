@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Profile | Bangladesh 2.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <style>
+        .profile-container {
+            padding: 20px;
+        }
+
+        .profile-header-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 4px solid var(--primary-light);
+            margin: 0 auto 16px;
+        }
+
+        .nid-badge {
+            background: var(--cat-blue-light);
+            color: var(--cat-blue);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: var(--radius-full);
+            display: inline-block;
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+
+        .profile-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 16px 10px;
+            border-radius: var(--radius-md);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stat-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .stat-card span {
+            font-size: 10px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .settings-category {
+            margin-bottom: 30px;
+        }
+
+        .settings-category h4 {
+            font-size: 14px;
+            text-transform: uppercase;
+            color: var(--text-light);
+            margin-bottom: 12px;
+            padding-left: 4px;
+        }
+
+        .settings-list {
+            background: white;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .settings-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            transition: background 0.2s;
+        }
+
+        .settings-item:last-child {
+            border-bottom: none;
+        }
+
+        .settings-item i {
+            width: 20px;
+            font-size: 18px;
+            color: var(--text-muted);
+        }
+
+        .settings-item span {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .settings-item .chevron {
+            margin-left: auto;
+            color: var(--text-light);
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header" style="padding-bottom: 40px; border-radius: 0 0 40px 40px;">
+            <div class="header-top">
+                <a href="index.html" class="menu-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                <h1>My Profile</h1>
+                <div class="menu-btn"><i class="fa-solid fa-pen-to-square"></i></div>
+            </div>
+        </header>
+
+        <main class="profile-container" style="margin-top: -30px;">
+            <div class="profile-header-card">
+                <div id="userMenuBtn" style="cursor: pointer;">
+                    <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                        alt="User" class="profile-avatar">
+                </div>
+                <h2 id="profileName">Citizen User</h2>
+                <p style="font-size: 14px; color: var(--text-muted);">citizen.user@bangladesh.gov.bd</p>
+                <div class="nid-badge">NID Verified</div>
+            </div>
+
+            <div class="profile-stats">
+                <div class="stat-card">
+                    <h3>12</h3><span>Services</span>
+                </div>
+                <div class="stat-card">
+                    <h3>4</h3><span>Pending</span>
+                </div>
+                <div class="stat-card">
+                    <h3>৳ 2.4K</h3><span>Wallet</span>
+                </div>
+            </div>
+
+            <div class="settings-category">
+                <h4>Government Identity</h4>
+                <div class="settings-list">
+                    <div class="settings-item">
+                        <i class="fa-solid fa-id-card"></i>
+                        <span>National ID Details</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                    <div class="settings-item">
+                        <i class="fa-solid fa-fingerprint"></i>
+                        <span>Biometric Data</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                    <div class="settings-item">
+                        <i class="fa-solid fa-passport"></i>
+                        <span>Passport Information</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-category">
+                <h4>App Settings</h4>
+                <div class="settings-list">
+                    <div class="settings-item">
+                        <i class="fa-solid fa-bell"></i>
+                        <span>Notification Settings</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                    <div class="settings-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Language (English)</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                    <div class="settings-item" id="logoutBtn" style="color: var(--cat-red);">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        <span>Logout Account</span>
+                        <i class="fa-solid fa-chevron-right chevron"></i>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- User Menu Modal (Glassmorphism Slide-up) -->
+        <div class="user-menu-overlay" id="userMenuOverlay">
+            <div class="user-menu">
+                <div class="menu-handle"></div>
+                <div class="menu-header">
+                    <img src="https://ui-avatars.com/api/?name=Citizen&background=0D8ABC&color=fff&rounded=true"
+                        alt="User" class="menu-avatar">
+                    <div class="menu-user-info">
+                        <h4 id="menuUserName">Citizen User</h4>
+                        <p id="menuUserNid">NID: 1234567890</p>
+                    </div>
+                    <button class="close-menu" id="closeMenuBtn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <div class="menu-sections">
+                    <div class="wallet-card">
+                        <div class="wallet-info">
+                            <span>Citizen Wallet</span>
+                            <h3>৳ 2,450.00</h3>
+                        </div>
+                        <button class="add-funds"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+
+                    <div class="menu-grid">
+                        <a href="profile.html" class="menu-item">
+                            <i class="fa-solid fa-user-gear"></i>
+                            <span>Profile Details</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Security</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-credit-card"></i>
+                            <span>Payment Methods</span>
+                        </a>
+                        <a href="#" class="menu-item">
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Help Center</span>
+                        </a>
+                    </div>
+
+                    <button class="logout-action" id="logoutBtn">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i><span>Home</span></a>
+            <a href="activity.html" class="nav-item"><i class="fa-solid fa-clock"></i><span>Activity</span></a>
+            <a href="scanner.html" class="nav-item scanner-btn">
+                <div class="scanner-icon"><i class="fa-solid fa-qrcode"></i></div>
+            </a>
+            <a href="inbox.html" class="nav-item"><i class="fa-regular fa-bell"></i><span>Inbox</span><span
+                    class="badge">3</span></a>
+            <a href="profile.html" class="nav-item active"><i class="fa-solid fa-user"></i><span>Profile</span></a>
+        </nav>
+    </div>
+    <script src="js/auth.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const userName = localStorage.getItem('userName');
+            if (userName) {
+                document.getElementById('profileName').textContent = userName;
+            }
+        });
+    </script>
+</body>
+
+</html>

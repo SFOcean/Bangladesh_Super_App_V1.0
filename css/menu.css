@@ -1,0 +1,164 @@
+/* 
+  User Menu Modal Styles (Glassmorphism Slide-up) 
+*/
+
+.user-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: none;
+    /* Controlled by JS */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.user-menu-overlay.active {
+    display: block;
+    opacity: 1;
+}
+
+.user-menu {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 100%);
+    width: 100%;
+    max-width: 480px;
+    background: var(--surface-color);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    padding: 24px 20px 40px;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.user-menu-overlay.active .user-menu {
+    transform: translate(-50%, 0);
+}
+
+.menu-handle {
+    width: 40px;
+    height: 4px;
+    background: #e2e8f0;
+    border-radius: 2px;
+    margin: 0 auto 20px;
+}
+
+.menu-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.menu-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid var(--cat-blue-light);
+}
+
+.menu-user-info h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.menu-user-info p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.close-menu {
+    margin-left: auto;
+    width: 36px;
+    height: 36px;
+    background: var(--bg-color);
+    border-radius: 50%;
+    color: var(--text-muted);
+}
+
+/* Wallet Card */
+.wallet-card {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.wallet-info span {
+    font-size: 12px;
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.wallet-info h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.add-funds {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: white;
+    font-size: 18px;
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.menu-item {
+    background: var(--bg-color);
+    padding: 16px;
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: var(--transition-fast);
+}
+
+.menu-item i {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.menu-item span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.menu-item:active {
+    background: var(--cat-blue-light);
+}
+
+/* Logout */
+.logout-action {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    background: var(--cat-red-light);
+    color: var(--cat-red);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    border: 1px solid rgba(239, 68, 68, 0.1);
+}
